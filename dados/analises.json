@@ -1,20 +1,21 @@
 {
-  "gerado_em": "2026-12-17T21:44-03:00",
+  "gerado_em": "2026-12-18T21:39-03:00",
   "modelo": "gemini-3.8-flash",
   "acoes": {
     "JHSF3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A JHSF Participações apresenta forte crescimento recente, com margens elevadas e rentabilidade expressiva medida pelo ROE de 27.16%. O P/L de 3.05 é muito baixo e o P/VP está abaixo de 1, o que pede conferência para verificar se há efeitos não recorrentes no lucro.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A JHSF apresenta múltiplos de avaliação bastante descontados, com P/L em 2,97 e P/VP de 0,81, além de um Dividend Yield atrativo de 7,55%. A companhia reportou forte rentabilidade no período, com ROE de 27,16% e margens operacionais elevadas, mantendo o endividamento controlado em 0,95x o EBITDA.",
       "pontos_fortes": [
-        "Crescimento da receita em 12m de 64.42%",
-        "Margem líquida de 48.27%",
-        "Boa liquidez corrente de 2.04x"
+        "Elevada rentabilidade recente, com ROE de 27,16% e margem líquida de 48,27%.",
+        "Endividamento equilibrado, com dívida líquida/EBITDA em 0,95x e liquidez corrente de 2,04x.",
+        "Forte expansão operacional, com crescimento de 64,42% na receita e 25,56% no lucro em 12 meses."
       ],
       "riscos": [
-        "P/L muito baixo de 3.05 exige conferência de lucros não recorrentes",
-        "Endividamento com dívida líquida sobre EBITDA em 0.95x"
+        "P/L de 2,97 e margem líquida de 48,27% são atipicamente altos para o setor e exigem checagem de possíveis receitas não recorrentes.",
+        "Negócio de incorporação e alta renda é sensível aos ciclos econômicos e variações de taxas de juros.",
+        "Captações recentes de dívida (debêntures) demandam acompanhamento do fluxo de caixa e custos financeiros futuros."
       ],
-      "leitura_fatos": "Os comunicados recentes destacam apresentações de resultados, inaugurações de lojas e projetos como o aeroporto e o FIDC, refletindo a dinâmica operacional da companhia.",
+      "leitura_fatos": "Os comunicados recentes indicam foco na expansão de empreendimentos de alta renda, como lojas exclusivas e aeroporto privado, além de captação de recursos via debêntures e FIDC.",
       "fatos": [
         {
           "data": "2026-12-09",
@@ -69,18 +70,19 @@
       ]
     },
     "MDNE3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Moura Dubeux apresenta indicadores atrativos com um P/L baixo de 2.90 e um ROE elevado de 24.29%. A receita e o lucro mostraram forte crescimento nos últimos doze meses.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Moura Dubeux apresenta indicadores operacionais robustos no setor de incorporação, com forte rentabilidade evidenciada pelo ROE de 24,29%. A empresa é negociada com múltiplos baixos de P/L (2,81) e P/VP (0,68), além de apresentar um elevado Dividend Yield de 15,05%. O endividamento permanece controlado, com Dívida Líquida/EBITDA em 0,57x.",
       "pontos_fortes": [
-        "ROE elevado de 24.29%",
-        "Boa margem líquida de 21.37%",
-        "Endividamento controlado com dívida líquida sobre EBITDA de 0.57x"
+        "Balanço sólido com baixa alavancagem de 0,57x e liquidez corrente de 2,20x.",
+        "Elevado retorno sobre o patrimônio (ROE de 24,29%) e forte crescimento de lucro (55,73%).",
+        "Múltiplos de valuation descontados, negociando abaixo do valor patrimonial (P/VP de 0,68)."
       ],
       "riscos": [
-        "O P/L muito baixo de 2.90 e o dividend yield de 14.57% pedem conferência para verificar a presença de lucros ou dividendos extraordinários",
-        "Setor de incorporações é cíclico e sensível a taxas de juros"
+        "P/L muito baixo (2,81) e Dividend Yield de 15,05% exigem checagem de possíveis receitas não recorrentes.",
+        "Setor de incorporação imobiliária é sensível a ciclos econômicos e oscilações nas taxas de juros.",
+        "Margem líquida de 21,37% muito próxima à margem EBITDA de 21,38%, demandando verificação do resultado financeiro e tributário."
       ],
-      "leitura_fatos": "Os fatos recentes mostram divulgações operacionais rotineiras, como a prévia do terceiro trimestre e ajustes em comitês.",
+      "leitura_fatos": "Os comunicados recentes focam em rotinas operacionais e de governança, como prévias do 3T26 e alterações em comitê estatutário. Destaca-se também a menção ao Índice de Dividendos (IDIV), alinhada ao elevado retorno em proventos recente.",
       "fatos": [
         {
           "data": "2026-11-10",
@@ -115,19 +117,19 @@
       ]
     },
     "PETR4": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Petrobras apresenta forte rentabilidade com ROE de 27.82% e margens elevadas, operando em um setor sujeito à volatilidade do ciclo de commodities. O P/L de 3.68 é baixo e o dividend yield atinge 6.86%, refletindo a geração robusta de caixa nos últimos 12 meses.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Petrobras apresenta múltiplos de valuation bastante baixos, com P/L de 3,73 e EV/EBITDA de 2,93x, acompanhados de elevada rentabilidade (ROE de 27,82%). Os resultados recentes mostram forte geração de caixa e crescimento expressivo de lucro e receita nos últimos 12 meses. O endividamento segue controlado em 1,03x Dívida Líquida/EBITDA, em linha com a geração operacional da companhia.",
       "pontos_fortes": [
-        "ROE elevado de 27.82%",
-        "Margem EBITDA expressiva de 49.13%",
-        "Boa geração de lucro de R$ 140.42 bi no período"
+        "Alta rentabilidade, com ROE de 27,82% e margem EBITDA de 49,13%.",
+        "Forte crescimento recente de receita (24,96%) e lucro líquido (32,03%).",
+        "Alavancagem controlada, com Dívida Líquida/EBITDA em 1,03x."
       ],
       "riscos": [
-        "P/L muito baixo (3.68x) e dividend yield de 6.86% exigem conferência de eventos não recorrentes",
-        "Liquidez corrente abaixo de 1 (0.90x)",
-        "Ciclo de commodities pode alterar drasticamente o lucro de um ano para outro"
+        "Liquidez corrente em 0,90x, indicando obrigações de curto prazo superiores aos ativos circulantes.",
+        "Exposição direta à volatilidade dos preços internacionais do petróleo e câmbio, inerente ao setor.",
+        "Múltiplos muito baixos (P/L de 3,73) podem refletir pico de ciclo de commodity ou lucros que demandam conferência."
       ],
-      "leitura_fatos": "Os fatos recentes mostram foco na distribuição de remuneração aos acionistas, aprovação do novo Plano de Negócios e movimentações estratégicas como aquisições no setor de etanol.",
+      "leitura_fatos": "Os comunicados recentes destacam pagamentos frequentes de proventos aos acionistas, inclusive remuneração extraordinária. Também indicam a aprovação do novo Plano de Negócios 2027-2031 e a diversificação de investimentos, como o retorno ao setor de etanol.",
       "fatos": [
         {
           "data": "2026-12-10",
@@ -182,19 +184,19 @@
       ]
     },
     "POMO4": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Marcopolo apresenta indicadores atrativos, como P/L de 3.54 e ROE de 24.98%, além de um dividendo em 12 meses muito alto. No entanto, a receita e o lucro mostraram quedas recentes nos últimos 12 meses.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Marcopolo apresenta múltiplos de valuation descontados, com P/L de 3,54 e P/VP de 0,88, além de forte rentabilidade refletida no ROE de 24,98%. O Dividend Yield recente atingiu o patamar atípico de 29,95%, enquanto a receita e o lucro recuaram nos últimos 12 meses.",
       "pontos_fortes": [
-        "ROE elevado de 24.98%",
-        "P/VP abaixo de 1 (0.88)",
-        "Endividamento controlado com Dívida líquida sobre EBITDA de 1.34x"
+        "Rentabilidade elevada com ROE de 24,98% e ROA de 10,67%.",
+        "Endividamento controlado com dívida líquida/EBITDA em 1,34x e liquidez corrente de 1,85x.",
+        "Margem EBITDA saudável de 15,11% e margem líquida de 11,97%."
       ],
       "riscos": [
-        "Dividend yield de 29.95% é muito alto e pede conferência para verificar se inclui valores extraordinários",
-        "Queda de 17.98% no crescimento do lucro em 12 meses",
-        "Notícia recente de lay-off nas plantas de Caxias do Sul"
+        "Dividend Yield de 29,95% é muito alto e sugere proventos extraordinários que podem não se repetir.",
+        "Queda operacional nos últimos 12 meses, com retração de 2,56% na receita e 17,98% no lucro.",
+        "Comunicação recente de lay-off nas plantas de Caxias do Sul aponta para desaceleração na produção."
       ],
-      "leitura_fatos": "Os fatos recentes incluem a divulgação de resultados, apresentação institucional e um comunicado sobre lay-off nas plantas de Caxias do Sul, o que exige atenção para a dinâmica operacional.",
+      "leitura_fatos": "O recente comunicado sobre lay-off nas fábricas de Caxias do Sul sinaliza possíveis ajustes operacionais diante da demanda. Os demais comunicados focam em apresentações de resultados e eventos institucionais com o mercado.",
       "fatos": [
         {
           "data": "2026-11-27",
@@ -219,19 +221,19 @@
       ]
     },
     "LAVV3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Lavvi apresenta um ROE de 22.61% e margem líquida de 18.02%, com um P/L de 4.81 e um dividend yield muito alto de 28.44%. O lucro teve queda de 21.42% em 12 meses, enquanto a receita cresceu 13.72%.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Lavvi apresenta múltiplos atrativos no setor de incorporações, negociando a um P/L de 4,66 e P/VP de 1,05. A companhia mantém rentabilidade sólida com ROE de 22,61% e alta liquidez corrente de 4,67x. Contudo, registrou queda de 21,42% no lucro nos últimos 12 meses.",
       "pontos_fortes": [
-        "ROE elevado de 22.61%",
-        "Boa liquidez corrente de 4.67x",
-        "Endividamento moderado com dívida líquida sobre EBITDA de 1.28x"
+        "Retorno sobre o patrimônio elevado, com ROE de 22,61%.",
+        "Excelente liquidez corrente de 4,67x e endividamento controlado (Dívida Líquida/EBITDA em 1,28x).",
+        "Boas margens operacionais, destacando-se a margem bruta de 34,08% e líquida de 18,02%."
       ],
       "riscos": [
-        "Dividend yield de 28.44% é extremo e pode incluir proventos extraordinários que vale conferir",
-        "Queda de 21.42% no lucro em 12 meses",
-        "P/L baixo de 4.81 exige cautela para verificar se há lucro não recorrente"
+        "O Dividend Yield extremo de 29,36% pode refletir proventos extraordinários e requer cautela quanto à sustentabilidade.",
+        "Queda de 21,42% no lucro líquido no período de 12 meses.",
+        "O setor de incorporação imobiliária é sensível a ciclos de juros e atividade econômica."
       ],
-      "leitura_fatos": "Os fatos recentes tratam da prévia operacional do 3T26, conference call e do pagamento de dividendos aprovado em novembro.",
+      "leitura_fatos": "As divulgações recentes tratam da divulgação de resultados e prévia operacional do 3T26, além de confirmarem datas para distribuição de dividendos.",
       "fatos": [
         {
           "data": "2026-11-04",
@@ -251,18 +253,19 @@
       ]
     },
     "PINE4": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "O Banco Pine apresenta um P/L baixo de 3.97 e um ROE elevado de 36.74%, acompanhado por um crescimento expressivo do lucro em 12 meses de 102.95%. Como se trata de uma instituição financeira, os indicadores de margem e EBITDA não se aplicam.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "O Banco Pine apresenta indicadores de alta rentabilidade recente, com ROE de 36,74% e forte expansão do lucro líquido em 12 meses. Suas ações são negociadas a um múltiplo P/L baixo de 4,13 e abaixo do preço justo de Graham calculado em R$ 21,01. Trata-se de uma instituição financeira de médio porte avaliada em R$ 2,57 bilhões no mercado.",
       "pontos_fortes": [
-        "ROE elevado de 36.74%",
-        "Forte crescimento do lucro em 12 meses (102.95%)",
-        "P/L atrativo de 3.97"
+        "ROE elevado de 36,74%, sinalizando alta rentabilidade sobre o patrimônio.",
+        "Forte crescimento de 102,95% no lucro líquido nos últimos 12 meses.",
+        "Múltiplo P/L de 4,13, indicando preço atrativo em relação aos lucros recentes."
       ],
       "riscos": [
-        "P/L muito baixo e crescimento forte exigem conferência para verificar se há lucros não recorrentes",
-        "P/VP em 1.46 indica negociação acima do valor patrimonial"
+        "O crescimento expressivo de lucros pode conter efeitos não recorrentes e exige cautela quanto à sua sustentabilidade.",
+        "O retorno sobre ativos (ROA) é de 1,78%, comum no setor bancário, mas que reflete a alavancagem típica da operação.",
+        "Bancos médios costumam enfrentar maior sensibilidade aos ciclos de crédito e inadimplência."
       ],
-      "leitura_fatos": "Os fatos recentes tratam de comunicação ao mercado e cancelamento de ações em tesouraria.",
+      "leitura_fatos": "O recente cancelamento de ações em tesouraria reduz o número de ações em circulação, o que costuma beneficiar a participação dos acionistas remanescentes.",
       "fatos": [
         {
           "data": "2026-11-11",
@@ -277,19 +280,19 @@
       ]
     },
     "WIZC3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Wiz Co apresenta rentabilidade sólida com ROE de 24.79% e um dividend yield elevado de 17.99%. Os múltiplos de preço, como P/L de 5.21 e EV/EBITDA de 1.53x, encontram-se em patamares baixos.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A WIZ Co apresenta alta rentabilidade com ROE de 24,79% e margens operacionais elevadas, além de manter posição de caixa líquido (Dívida líquida/EBITDA de -0,12x). Seus múltiplos de preço mostram P/L de 5,09 e um Dividend Yield bastante alto de 18,39%. Por outro lado, a empresa registrou queda de 19,77% na receita nos últimos 12 meses.",
       "pontos_fortes": [
-        "ROE elevado de 24.79%",
-        "Caixa líquido positivo com Dívida líquida/EBITDA de -0.12x",
-        "Dividend yield expressivo de 17.99%"
+        "Retorno sobre o patrimônio elevado, com ROE de 24,79%.",
+        "Estrutura de capital sólida, com caixa líquido (Dívida líquida/EBITDA de -0,12x).",
+        "Margens operacionais fortes, destacando-se a margem EBITDA de 51,42%."
       ],
       "riscos": [
-        "Dividend yield muito alto e P/L baixo pedem conferência, pois podem refletir lucros ou dividendos não recorrentes",
-        "Queda de 19.77% na receita em 12 meses",
-        "Crescimento negativo do lucro de 2.60% no período"
+        "Dividend Yield muito elevado (18,39%), que pode decorrer de proventos extraordinários e exige conferência.",
+        "Retração de 19,77% na receita líquida nos últimos 12 meses.",
+        "Lucro líquido em leve queda de 2,60% no período recente."
       ],
-      "leitura_fatos": "Os fatos recentes registram a conclusão da alienação da Inter Seguros, o que pode ter gerado efeitos extraordinários nos resultados.",
+      "leitura_fatos": "Os comunicados recentes destacam o fechamento da alienação da Inter Seguros. Esse movimento pode gerar efeitos não recorrentes nos resultados e no caixa da companhia.",
       "fatos": [
         {
           "data": "2026-12-01",
@@ -309,18 +312,19 @@
       ]
     },
     "DIRR3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Direcional Engenharia apresenta alta rentabilidade, com ROE de 32.92% e margem líquida de 17.13%. O dividend yield de 16.19% e o P/L de 6.01 chamam atenção pelo patamar atípico, exigindo cautela para verificar se há eventos extraordinários.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Direcional apresenta forte rentabilidade no setor de incorporação, destacando-se com ROE de 32,92% e margem líquida de 17,13%. A companhia combina baixo endividamento com múltiplos de preço atrativos, negociando a um P/L de 5,86x. Os modelos teóricos de Graham e Bazin sugerem potenciais de valorização frente à cotação atual.",
       "pontos_fortes": [
-        "ROE elevado de 32.92%",
-        "Boa margem líquida de 17.13%",
-        "Endividamento controlado com dívida líquida sobre EBITDA de 0.50x"
+        "Elevado retorno sobre o patrimônio (ROE de 32,92%) e margem EBITDA sólida de 26,20%.",
+        "Estrutura financeira equilibrada, com dívida líquida/EBITDA de 0,50x e liquidez corrente de 3,86x.",
+        "Forte distribuição de proventos recente, com Dividend Yield de 16,60%."
       ],
       "riscos": [
-        "Dividend yield muito alto de 16.19% que pode incluir proventos não recorrentes",
-        "P/L baixo de 6.01 que requer conferência da sustentabilidade do lucro"
+        "Dividend Yield muito elevado (16,60%) exige checar a sustentabilidade ou presença de pagamentos extraordinários.",
+        "O setor de incorporação é historicamente cíclico e sensível a juros e crédito imobiliário.",
+        "Diferença acentuada entre o ROE (32,92%) e o ROA (5,66%), refletindo a alavancagem operacional típica da atividade."
       ],
-      "leitura_fatos": "Os fatos recentes incluem a divulgação dos resultados do 3T26, a prévia operacional e a assinatura de um memorando de entendimentos.",
+      "leitura_fatos": "Os comunicados recentes destacam a inclusão das ações no índice IBrX 50 e a assinatura de um memorando de entendimentos, além da divulgação regular dos resultados e prévias operacionais do 3T26.",
       "fatos": [
         {
           "data": "2026-12-07",
@@ -350,18 +354,19 @@
       ]
     },
     "CURY3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Cury apresenta forte crescimento de receita e lucro nos últimos doze meses, acompanhados por rentabilidade elevada. O dividend yield é muito alto, o que pode refletir o pagamento de proventos extraordinários e vale conferir.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Cury apresenta forte rentabilidade no setor de incorporação, com ROE de 65,06% e crescimento de lucro de 25,77% em 12 meses. A empresa opera com caixa líquido (Dívida Líquida/EBITDA de -0,20x) e distribui proventos elevados, registrando um Dividend Yield de 18,15%. O papel negocia a um P/L de 7,06, mas com P/VP elevado de 4,59.",
       "pontos_fortes": [
-        "ROE elevado de 65.06%",
-        "Caixa líquido positivo com dívida líquida sobre EBITDA de -0.20x",
-        "Crescimento da receita em 12 meses de 29.18%"
+        "Estrutura financeira sólida, operando com caixa líquido (Dív. Líquida/EBITDA de -0,20x) e liquidez corrente de 1,64x.",
+        "Alta rentabilidade e eficiência operacional, com ROE de 65,06% e margem líquida de 17,64%.",
+        "Forte crescimento recente, com avanço de 29,18% na receita e 25,77% no lucro líquido nos últimos 12 meses."
       ],
       "riscos": [
-        "Dividend yield muito alto de 17.84% pede conferência sobre a recorrência",
-        "P/VP em 4.67 indica preço negociado bem acima do valor patrimonial"
+        "Dividend Yield de 18,15% é muito elevado e pode incluir proventos extraordinários que talvez não se repitam.",
+        "P/VP de 4,59x indica que a ação negocia bem acima do seu valor patrimonial contábil.",
+        "Preço atual está 16,69% acima do preço justo calculado pela fórmula de Graham (R$ 22,09)."
       ],
-      "leitura_fatos": "Os fatos recentes mostram a divulgação de resultados periódicos e a entrada da empresa no índice IBrX 50.",
+      "leitura_fatos": "As divulgações recentes focam na divulgação e apresentações dos resultados do 3T26, além de registrar a inclusão das ações da companhia no índice IBrX 50.",
       "fatos": [
         {
           "data": "2026-11-11",
@@ -387,81 +392,23 @@
           "data": "2026-09-09",
           "categoria": "Comunicado ao Mercado",
           "assunto": "Entrada da Cury no IBrX 50"
-        },
-        {
-          "data": "2026-08-20",
-          "categoria": "Comunicado ao Mercado",
-          "assunto": "Participação de executivo em evento online"
-        }
-      ]
-    },
-    "GRND3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Grendene apresenta um P/L baixo de 5.55 e um dividend yield muito alto de 32.07%, acompanhados de uma sólida posição de caixa líquido. No entanto, houve queda na receita e no lucro nos últimos 12 meses.",
-      "pontos_fortes": [
-        "Boa rentabilidade com ROE de 17.10%",
-        "Caixa líquido com dívida líquida sobre EBITDA de -0.29x",
-        "Forte liquidez corrente de 3.60x"
-      ],
-      "riscos": [
-        "Dividend yield de 32.07% é extremo e pode incluir proventos extraordinários",
-        "Queda de 20.77% no lucro em 12 meses",
-        "Crescimento da receita negativo em -2.68%"
-      ],
-      "leitura_fatos": "Os fatos recentes mostram a realização de videoconferência sobre o 3T26 e o anúncio de um novo programa de recompra de ações.",
-      "fatos": [
-        {
-          "data": "2026-11-06",
-          "categoria": "Comunicado ao Mercado",
-          "assunto": "Apresentação videoconferência - 3T26 e 9M26"
-        },
-        {
-          "data": "2026-11-05",
-          "categoria": "Fato Relevante",
-          "assunto": "Novo programa de recompra de ações ordinárias de emissão da Companhia"
-        }
-      ]
-    },
-    "BGIP4": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "O Banese apresenta um P/L baixo de 3.73 e um ROE sólido de 18.19% nos últimos 12 meses. O lucro teve alta de 43.41%, somando R$ 191.4 milhões, enquanto as ações negociam abaixo do valor patrimonial com P/VP de 0.68.",
-      "pontos_fortes": [
-        "ROE elevado de 18.19%",
-        "P/VP abaixo de 1 indicando desconto sobre o patrimônio",
-        "Forte crescimento do lucro em 12 meses"
-      ],
-      "riscos": [
-        "P/L muito baixo pede conferência para verificar se há lucro não recorrente",
-        "Dividend yield de 3.16% abaixo da média de algumas instituições financeiras",
-        "Oscilações típicas do setor financeiro regional"
-      ],
-      "leitura_fatos": "Os fatos recentes tratam de procedimentos administrativos rotineiros, como alteração de calendário de resultados e eleição de conselheiro.",
-      "fatos": [
-        {
-          "data": "2026-10-07",
-          "categoria": "Comunicado ao Mercado",
-          "assunto": "Alteração da data de divulgação dos resultados 3T2026"
-        },
-        {
-          "data": "2026-10-01",
-          "categoria": "Comunicado ao Mercado",
-          "assunto": "Eleição do Vice-Presidente do Conselho de Administração"
         }
       ]
     },
     "TEND3": {
-      "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Tenda apresenta indicadores fortes com ROE de 34.37% e margem líquida de 10.68%. O P/L está em 3.99x, um patamar baixo que pede cautela para verificar se há efeitos não recorrentes no lucro.",
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Construtora Tenda apresenta múltiplos de valuation comprimidos, com P/L de 3,69 e EV/EBITDA de 2,25x. A empresa demonstra rentabilidade elevada com ROE de 34,37% e alavancagem financeira baixa, com dívida líquida sobre EBITDA de 0,33x.",
       "pontos_fortes": [
-        "ROE elevado de 34.37%",
-        "Endividamento baixo com Dívida Líquida/EBITDA de 0.33x",
-        "Crescimento da receita em 12 meses de 24.63%"
+        "Retorno sobre o patrimônio elevado, com ROE de 34,37%.",
+        "Endividamento controlado, com Dívida Líquida/EBITDA de 0,33x e liquidez corrente de 1,67x.",
+        "Crescimento de receita de 24,63% nos últimos 12 meses associado a um Dividend Yield de 7,77%."
       ],
       "riscos": [
-        "P/L muito baixo (3.99x) exige conferir a sustentabilidade do lucro",
-        "P/VP acima de 1 (1.37x)"
+        "P/L muito baixo (3,69), o que exige checar se houve eventos ou receitas não recorrentes inflando o lucro recente.",
+        "Sensibilidade do setor de incorporação a ciclos econômicos e custos de construção.",
+        "Crescimento do lucro (4,67%) bem abaixo da expansão da receita (24,63%), sinalizando pressão nas margens."
       ],
-      "leitura_fatos": "Os fatos recentes mostram foco em transparência com o mercado, divulgação de prévia e resultados, além de um novo plano de recompra de ações e a entrada no índice Ibovespa.",
+      "leitura_fatos": "Os comunicados mostram eventos corporativos relevantes, como a transição de CEO, a entrada da ação no Ibovespa e a aprovação de um novo programa de recompra de ações.",
       "fatos": [
         {
           "data": "2026-12-07",
@@ -515,20 +462,47 @@
         }
       ]
     },
+    "GRND3": {
+      "modelo": "gemini-3.8-flash",
+      "resumo": "A Grendene apresenta uma sólida estrutura financeira, com caixa líquido superior à dívida e liquidez corrente elevada. A empresa negocia com múltiplos de P/L e P/VP descontados, além de entregar uma rentabilidade sobre o patrimônio (ROE) de 17,10%. Contudo, os últimos 12 meses mostram queda nas receitas e no lucro líquido.",
+      "pontos_fortes": [
+        "Estrutura de capital sólida, com dívida líquida negativa (-0,29x EBITDA) e liquidez corrente de 3,60x.",
+        "Bons retornos operacionais, destacados pelo ROE de 17,10% e margem líquida de 22,21%.",
+        "Múltiplos de avaliação baixos, com P/L de 5,60 e P/VP de 0,96."
+      ],
+      "riscos": [
+        "O Dividend Yield muito alto de 31,79% sugere proventos extraordinários e exige conferência sobre sua sustentabilidade.",
+        "Retração de 20,77% no lucro e queda de 2,68% na receita nos últimos 12 meses.",
+        "O lucro líquido superou o EBITDA no período, indicando possível efeito relevante de receitas financeiras ou eventos não recorrentes."
+      ],
+      "leitura_fatos": "O anúncio recente de um novo programa de recompra de ações sugere que a administração pode enxergar valor nos papéis negociados abaixo do valor patrimonial.",
+      "fatos": [
+        {
+          "data": "2026-11-06",
+          "categoria": "Comunicado ao Mercado",
+          "assunto": "Apresentação videoconferência - 3T26 e 9M26"
+        },
+        {
+          "data": "2026-11-05",
+          "categoria": "Fato Relevante",
+          "assunto": "Novo programa de recompra de ações ordinárias de emissão da Companhia"
+        }
+      ]
+    },
     "PLPL3": {
       "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Plano & Plano apresenta indicadores atrativos com P/L de 3.29 e ROE de 24.01%, refletindo uma alta rentabilidade recente. No entanto, o lucro dos últimos 12 meses recuou 35.16% frente ao período anterior, exigindo cautela na análise. O dividend yield atinge 10.78% e a empresa negocia abaixo do valor patrimonial.",
+      "resumo": "A Plano & Plano apresenta indicadores atrativos com P/L de 3.09 e ROE de 24.01%, embora o lucro nos últimos 12 meses tenha recuado 35.16%. A empresa negocia abaixo do valor patrimonial (P/VP de 0.74) e oferece um dividend yield de 11.51%.",
       "pontos_fortes": [
-        "ROE elevado de 24.01%",
-        "Boa liquidez corrente de 3.27x",
-        "Endividamento controlado com dívida líquida sobre EBITDA de 0.81x"
+        "Boa rentabilidade com ROE de 24.01%",
+        "Endividamento controlado com Dívida líquida sobre EBITDA de 0.81x",
+        "Boa liquidez corrente de 3.27x"
       ],
       "riscos": [
         "Queda de 35.16% no lucro em 12 meses",
-        "P/L muito baixo (3.29x) pode indicar lucro não recorrente que vale conferir",
-        "Setor cíclico sujeito a variações nas margens"
+        "P/L muito baixo (3.09x) pede conferência para verificar se há itens não recorrentes no resultado",
+        "Crescimento do lucro descolado do crescimento da receita de 14.47%"
       ],
-      "leitura_fatos": "Os fatos recentes mostram a divulgação de resultados trimestrais, a prévia operacional e a entrada da companhia no índice IBrX 100.",
+      "leitura_fatos": "Os fatos recentes mostram divulgação de resultados trimestrais, prévias operacionais e a entrada da ação no índice IBrX 100 da B3.",
       "fatos": [
         {
           "data": "2026-12-08",
@@ -557,34 +531,46 @@
         }
       ]
     },
-    "EQPA3": {
+    "BGIP4": {
       "modelo": "gemini-3.5-flash-lite",
-      "resumo": "A Equatorial Pará apresenta indicadores de rentabilidade elevados, com ROE de 27.13% e um dividendo atípico nos últimos 12 meses. O P/L está em 6.94 e a dívida líquida sobre o EBITDA em 2.14 vezes.",
+      "resumo": "O Banese apresenta um P/L baixo de 3.69 e um P/VP de 0.67, indicando negociação abaixo do valor patrimonial. O ROE em 12 meses atinge 18.19% com lucro de R$ 191.4 milhões.",
       "pontos_fortes": [
-        "ROE elevado de 27.13%",
-        "Boa liquidez corrente de 2.01x",
-        "Preço abaixo do valor justo calculado"
+        "ROE atrativo de 18.19%",
+        "Crescimento do lucro em 12 meses de 43.41%",
+        "P/VP abaixo de 1 (0.67)"
       ],
       "riscos": [
-        "Dividend yield muito alto de 26.74% que pode incluir proventos extraordinários e pede conferência",
-        "Queda de 10.25% no lucro em 12 meses"
+        "O P/L muito baixo (3.69) exige conferência para verificar se há lucro não recorrente",
+        "Preço atual acima do valor justo estimado pelo método de Bazin"
       ],
-      "leitura_fatos": "",
-      "fatos": []
+      "leitura_fatos": "Os fatos recentes tratam de procedimentos administrativos normais, como alteração de data de balanço e eleição de cargo no conselho.",
+      "fatos": [
+        {
+          "data": "2026-10-07",
+          "categoria": "Comunicado ao Mercado",
+          "assunto": "Alteração da data de divulgação dos resultados 3T2026"
+        },
+        {
+          "data": "2026-10-01",
+          "categoria": "Comunicado ao Mercado",
+          "assunto": "Eleição do Vice-Presidente do Conselho de Administração"
+        }
+      ]
     },
     "BMGB4": {
       "modelo": "gemini-3.5-flash-lite",
-      "resumo": "O Banco Bmg apresenta múltiplos bastante deprimidos, com P/L de 1.70 e P/VP de 0.21, acompanhados por um dividendo em 12 meses elevado. O ROE fica em 12.25% com lucro de R$ 629.8 milhões.",
+      "resumo": "O Banco Bmg apresenta indicadores atípicos, como um P/L muito baixo de 1.79 e um dividend yield elevado de 29.83%. O ROE ficou em 12.25% e o lucro dos últimos 12 meses somou R$ 629.8 milhões.",
       "pontos_fortes": [
-        "ROE de 12.25%",
-        "Crescimento do lucro de 12.28% em 12m",
-        "P/VP muito baixo em 0.21"
+        "ROE de 12.25% acima de 10%",
+        "Crescimento do lucro de 12.28% em 12 meses",
+        "P/VP reduzido de 0.22"
       ],
       "riscos": [
-        "P/L muito baixo de 1.70 exige conferência de itens não recorrentes",
-        "Dividend yield de 31.40% pode incluir proventos extraordinários"
+        "Dividend yield de 29.83% exige conferência para verificar se inclui proventos extraordinários",
+        "P/L de 1.79 é extremamente baixo e vale investigar a sustentabilidade do lucro",
+        "Setor bancário não utiliza margem nem EBITDA"
       ],
-      "leitura_fatos": "Os fatos recentes mostram anúncios de JCP, programa de recompra de ações e emissão de letras financeiras.",
+      "leitura_fatos": "Os fatos recentes incluem o pagamento de JCP no 3T26, aquisição de ações próprias e emissão de letras financeiras.",
       "fatos": [
         {
           "data": "2026-12-10",
@@ -637,6 +623,22 @@
           "assunto": "Conclusão da cessão sem retenção de riscos e benefícios Cartões INSS"
         }
       ]
+    },
+    "EQPA3": {
+      "modelo": "gemini-3.5-flash-lite",
+      "resumo": "A Equatorial Pará apresenta indicadores de rentabilidade elevados, com ROE de 27,13% e margem líquida de 11,36%. O P/L está em 6,94 e o dividend yield chama atenção em 26,74%.",
+      "pontos_fortes": [
+        "ROE elevado de 27,13%",
+        "Endividamento controlado com Dívida Líquida/EBITDA de 2,14x",
+        "Boa liquidez corrente de 2,01x"
+      ],
+      "riscos": [
+        "Dividend yield muito alto de 26,74% que pode incluir proventos extraordinários e exige conferência",
+        "Queda de 10,25% no lucro nos últimos 12 meses",
+        "P/L baixo de 6,94 que pode refletir lucro não recorrente"
+      ],
+      "leitura_fatos": "Não há fatos relevantes ou comunicados registrados nos últimos 120 dias.",
+      "fatos": []
     }
   }
 }
