@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T22:32-03:00",
+  "gerado_em": "2026-12-24T22:25-03:00",
   "analisadas": 287,
   "aprovadas": 73,
   "criterios": {
@@ -555,16 +555,16 @@
       "nome": "BANCO BMG S.A.",
       "setor": "Bancos",
       "preco": 4.93,
-      "preco_justo_graham": 36.81,
-      "potencial_graham": 646.63,
-      "preco_justo_bazin": 24.16,
-      "potencial_bazin": 390.12,
-      "pl": 1.82,
+      "preco_justo_graham": 36.51,
+      "potencial_graham": 640.57,
+      "preco_justo_bazin": 23.97,
+      "potencial_bazin": 386.14,
+      "pl": 1.83,
       "pvp": 0.22,
       "roe": 12.25,
       "margem_liquida": null,
       "div_liq_ebitda": null,
-      "dy": 29.41,
+      "dy": 29.17,
       "nota": 68.23
     }
   ]
