@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-30T22:45-03:00",
-  "analisadas": 287,
+  "gerado_em": "2026-12-31T22:56-03:00",
+  "analisadas": 285,
   "aprovadas": 72,
   "criterios": {
     "universo_por_liquidez": 300,
@@ -19,7 +19,6 @@
     "preço acima do preço justo (Graham e Bazin)": 15,
     "dívida alta": 12,
     "P/L acima do máximo": 2,
-    "balanço desatualizado": 2,
     "patrimônio zero ou negativo": 1
   },
   "universo": [
@@ -228,7 +227,6 @@
     "AALR3",
     "CSUD3",
     "PDTC3",
-    "AGXY3",
     "LOGN3",
     "CAMB3",
     "BMEB4",
@@ -282,7 +280,6 @@
     "GSHP3",
     "REDE3",
     "PEAB3",
-    "AVLL3",
     "FIEI3",
     "RVEE3",
     "BDLL4",
@@ -555,16 +552,16 @@
       "nome": "BANCO BMG S.A.",
       "setor": "Bancos",
       "preco": 4.82,
-      "preco_justo_graham": 35.91,
-      "potencial_graham": 645.11,
-      "preco_justo_bazin": 23.58,
-      "potencial_bazin": 389.12,
-      "pl": 1.82,
+      "preco_justo_graham": 36.51,
+      "potencial_graham": 657.47,
+      "preco_justo_bazin": 23.97,
+      "potencial_bazin": 397.23,
+      "pl": 1.79,
       "pvp": 0.22,
       "roe": 12.25,
       "margem_liquida": null,
       "div_liq_ebitda": null,
-      "dy": 29.35,
+      "dy": 29.83,
       "nota": 68.31
     }
   ]
